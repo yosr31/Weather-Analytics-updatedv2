@@ -1,0 +1,168 @@
+{
+  "dataset": "validated_weather.csv",
+  "created_at": "2026-12-17T02:36:03",
+  "repeats": 3,
+  "logical_cpus": 8,
+  "thread_counts": [
+    2,
+    4
+  ],
+  "correctness": "PASS",
+  "runs": [
+    {
+      "language": "Java",
+      "mode": "Sequential",
+      "threads": 1,
+      "time_ns": 70389919,
+      "samples_ns": [
+        70389919,
+        74854713,
+        69296820
+      ],
+      "stats": {
+        "count": 5000,
+        "temp_sum": 136332044,
+        "temp_min": 13330,
+        "temp_max": 37350,
+        "humidity_sum": 257946126,
+        "wind_sum": 80245573,
+        "rain_sum": 1700970,
+        "hot_count": 1461,
+        "rainy_count": 1179
+      },
+      "correct": true
+    },
+    {
+      "language": "C",
+      "mode": "Sequential",
+      "threads": 1,
+      "time_ns": 134308744,
+      "samples_ns": [
+        119892361,
+        153337822,
+        134308744
+      ],
+      "stats": {
+        "count": 5000,
+        "temp_sum": 136332044,
+        "temp_min": 13330,
+        "temp_max": 37350,
+        "humidity_sum": 257946126,
+        "wind_sum": 80245573,
+        "rain_sum": 1700970,
+        "hot_count": 1461,
+        "rainy_count": 1179
+      },
+      "correct": true
+    },
+    {
+      "language": "Java",
+      "mode": "Multithreaded",
+      "threads": 2,
+      "time_ns": 84963802,
+      "samples_ns": [
+        78743308,
+        90336295,
+        84963802
+      ],
+      "speedup": 0.8284695051664472,
+      "efficiency_pct": 41.42347525832236,
+      "stats": {
+        "count": 5000,
+        "temp_sum": 136332044,
+        "temp_min": 13330,
+        "temp_max": 37350,
+        "humidity_sum": 257946126,
+        "wind_sum": 80245573,
+        "rain_sum": 1700970,
+        "hot_count": 1461,
+        "rainy_count": 1179
+      },
+      "correct": true,
+      "amdahl_serial_fraction_estimate": 0.49457518426619984,
+      "amdahl_theoretical_speedup": 1.3381728942475057
+    },
+    {
+      "language": "C",
+      "mode": "Multithreaded",
+      "threads": 2,
+      "time_ns": 125844954,
+      "samples_ns": [
+        125844954,
+        119527961,
+        131201648
+      ],
+      "speedup": 1.0672556962434903,
+      "efficiency_pct": 53.36278481217451,
+      "stats": {
+        "count": 5000,
+        "temp_sum": 136332044,
+        "temp_min": 13330,
+        "temp_max": 37350,
+        "humidity_sum": 257946126,
+        "wind_sum": 80245573,
+        "rain_sum": 1700970,
+        "hot_count": 1461,
+        "rainy_count": 1179
+      },
+      "correct": true,
+      "amdahl_serial_fraction_estimate": 0.9718446854036856,
+      "amdahl_theoretical_speedup": 1.0142786674856952
+    },
+    {
+      "language": "Java",
+      "mode": "Multithreaded",
+      "threads": 4,
+      "time_ns": 77390410,
+      "samples_ns": [
+        77390410,
+        77215610,
+        84154303
+      ],
+      "speedup": 0.909543172080365,
+      "efficiency_pct": 22.738579302009125,
+      "stats": {
+        "count": 5000,
+        "temp_sum": 136332044,
+        "temp_min": 13330,
+        "temp_max": 37350,
+        "humidity_sum": 257946126,
+        "wind_sum": 80245573,
+        "rain_sum": 1700970,
+        "hot_count": 1461,
+        "rainy_count": 1179
+      },
+      "correct": true,
+      "amdahl_serial_fraction_estimate": 0.49457518426619984,
+      "amdahl_theoretical_speedup": 1.6104838940409099
+    },
+    {
+      "language": "C",
+      "mode": "Multithreaded",
+      "threads": 4,
+      "time_ns": 131903747,
+      "samples_ns": [
+        131903747,
+        127525052,
+        139288407
+      ],
+      "speedup": 1.0182329695304257,
+      "efficiency_pct": 25.455824238260643,
+      "stats": {
+        "count": 5000,
+        "temp_sum": 136332044,
+        "temp_min": 13330,
+        "temp_max": 37350,
+        "humidity_sum": 257946126,
+        "wind_sum": 80245573,
+        "rain_sum": 1700970,
+        "hot_count": 1461,
+        "rainy_count": 1179
+      },
+      "correct": true,
+      "amdahl_serial_fraction_estimate": 0.9718446854036856,
+      "amdahl_theoretical_speedup": 1.0215720110146809
+    }
+  ],
+  "methodology": "Median elapsed wall-clock nanoseconds; same canonical CSV; Java and C outputs checked against sequential reference."
+}

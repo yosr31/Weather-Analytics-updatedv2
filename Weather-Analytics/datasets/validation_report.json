@@ -1,0 +1,21 @@
+{
+  "rows_received": 5000,
+  "valid_rows": 5000,
+  "rejected_rows": 0,
+  "imputed_values": 83,
+  "missing_by_column": {
+    "temp_c": 29,
+    "humidity_pct": 24,
+    "wind_kmh": 17,
+    "precip_mm": 13
+  },
+  "errors": [],
+  "columns": [
+    "date",
+    "city",
+    "temp_c",
+    "humidity_pct",
+    "wind_kmh",
+    "precip_mm"
+  ]
+}
